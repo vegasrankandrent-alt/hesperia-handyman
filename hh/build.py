@@ -529,6 +529,8 @@ def build_about():
   <p>{CITY} is home base, and we also serve nearby communities:</p>
   {city_links(r, home=False)}
   <p>See our full list of <a href="{r}services/">handyman services</a> or <a href="{r}contact/">get in touch</a> for a quote.</p>
+  <h2>Other local pros we recommend</h2>
+  <p>Have family on the Central Coast? For repairs and installs in Salinas, we point people to this trusted <a href="https://salinashandymanpro.com/" target="_blank" rel="noopener">handyman</a> team. Planning a wedding, prom or big night out in the South Bay? Our neighbors in Carson offer a reliable <a href="https://carsonlimousine.com/" target="_blank" rel="noopener">limousine rental service</a>.</p>
 </div></section>"""
     page("about/", f"About Us | {BRAND} | {CITY}, {STATE}",
          f"Learn about {BRAND}, a local handyman service bringing honest, dependable home repairs to {CITY}, CA and nearby areas. Call {PHONE}.",
