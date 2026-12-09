@@ -244,7 +244,7 @@ def quote_form(r, service=None, city=None, compact=False, title="Get a Free Quot
     svc = opts([s["name"] for s in SERVICES] + ["Other / not sure"], service, "Choose a service")
     cty = opts([CITY] + [c["name"] for c in CITIES] + ["Other"], city, "Choose your city")
     msg = f'<label>What do you need done?<textarea name="job_details" rows="{2 if compact else 3}" required placeholder="e.g. patch a drywall hole, mount a TV, fix a sticking door"></textarea></label><label>Best time to reach you <span class="opt">(optional)</span><input name="best_time" placeholder="e.g. weekday mornings"></label>'
-    return f"""<form class="quote-form{' compact' if compact else ''}" action="https://api.web3forms.com/submit" method="POST">
+    return f"""<form class="quote-form{' compact' if compact else ''}" action="https://formsubmit.co/{FORM_EMAIL}" method="POST">
   <p class="form-title">{title}</p>
   <p class="form-sub">Fast response. No obligation.</p>
   <div class="row2"><label>Name<input name="name" autocomplete="name" required></label>
@@ -252,11 +252,11 @@ def quote_form(r, service=None, city=None, compact=False, title="Get a Free Quot
   <div class="row2"><label>Service<select name="service" required>{svc}</select></label>
   <label>City<select name="city" required>{cty}</select></label></div>
   {msg}
-  <input type="hidden" name="access_key" value="{FORM_KEY}">
-  <input type="hidden" name="subject" value="New quote request - {BRAND}">
-  <input type="hidden" name="from_name" value="{BRAND} Website">
-  <input type="hidden" name="redirect" value="{SITE_URL}/thank-you/">
-  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+  <input type="hidden" name="_subject" value="New quote request - {BRAND}">
+  <input type="hidden" name="_next" value="{SITE_URL}/thank-you/">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
   <button class="btn btn-call btn-lg btn-block" type="submit">Get My Free Quote</button>
   <p class="form-note">Prefer to talk? Call <a href="tel:{PHONE_TEL}">{PHONE}</a></p>
 </form>"""
@@ -608,7 +608,7 @@ def build_privacy():
 <p>We do not sell your personal information, and we do not share it for cross-context behavioral advertising.</p>"""),
         ("sharing", "How We Share Information", """<p>We only share information with service providers who help us run our business, and only as needed:</p>
 <ul>
-<li><strong>Web3Forms</strong> processes and delivers the quote forms on this Site to our email.</li>
+<li><strong>FormSubmit</strong> processes and delivers the quote forms on this Site to our email.</li>
 <li><strong>Cloudflare</strong> and <strong>GitHub</strong> host and secure the Site.</li>
 <li><strong>Google</strong> provides the map embedded in our footer and the fonts used on the Site.</li>
 <li>Parts suppliers or payment processors, when needed to complete your repair or payment.</li>
@@ -667,7 +667,7 @@ def build_cookies():
 <li><strong>Google Maps</strong> &ndash; the map in our footer may set cookies to show the map and remember your map settings.</li>
 <li><strong>Google Fonts</strong> &ndash; delivers the fonts used on the Site and may log your IP address.</li>
 <li><strong>Cloudflare</strong> &ndash; our hosting and security provider may set strictly necessary cookies to protect the Site from bots and attacks.</li>
-<li><strong>Web3Forms</strong> &ndash; processes quote requests when you submit a form.</li>
+<li><strong>FormSubmit</strong> &ndash; processes quote requests when you submit a form.</li>
 </ul>
 <p>These companies control their own cookies. Please see their privacy policies for details.</p>"""),
         ("manage", "How to Manage Cookies", "<p>You can block or delete cookies in your browser settings. Most browsers also let you block third-party cookies only. Blocking cookies may stop parts of the Site, such as the map, from working, but you can still call us or submit a quote request.</p>"),

@@ -7,8 +7,9 @@ PHONE = "(760) 421-5177"
 PHONE_TEL = "+17604215177"
 EMAIL = "admin@hesperiahandyman.com"
 STREET = "15885 Main St. #175"
-# Quote forms are sent by Web3Forms (web3forms.com). Replace with the access key for this site's email.
-FORM_KEY = "YOUR_WEB3FORMS_ACCESS_KEY"
+# Quote forms are sent by FormSubmit (formsubmit.co) to this address. The first submission sends an
+# activation email; after activating, you can swap in the random alias FormSubmit provides to hide the address.
+FORM_EMAIL = "admin@hesperiahandyman.com"
 HOURS = "Mon–Sat 7:00am–6:00pm"
 HOURS_SCHEMA = ["Mo-Sa 07:00-18:00"]
 CITY, STATE, ZIP = "Hesperia", "CA", "92345"
