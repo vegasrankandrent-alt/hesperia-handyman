@@ -316,6 +316,7 @@ def build_home():
     <h2>{CITY}'s go-to handyman for repairs and upgrades</h2>
     <p>Every home has a list of jobs that keep getting pushed back: the hole in the hallway wall, the door that won't latch, the ceiling fan still in the box. {BRAND} takes care of them. We work in homes all over {CITY}, from the neighborhoods off Main St and Bear Valley Rd to homes near Hesperia Lake Park and along I Ave, Ranchero Rd and Maple Ave.</p>
     <p>We handle the jobs homeowners need most: {svc_link(r, "drywall-repair", "drywall repair")}, {svc_link(r, "interior-exterior-painting", "painting")}, {svc_link(r, "door-window-repair", "door and window repair")}, {svc_link(r, "fixture-installation", "fixture and ceiling fan installation")}, {svc_link(r, "tv-mounting-furniture-assembly", "TV mounting")}, {svc_link(r, "minor-plumbing-repairs", "minor plumbing")} and {svc_link(r, "fence-gate-repair", "fence and gate repair")}. You get a clear quote before any work starts.</p>
+    <p>Have family back east? We recommend these <a href="https://www.severnhandyman.com/" target="_blank">handyman services</a> in Severn, Maryland, and these <a href="https://www.dalecityhandyman.com/" target="_blank">handyman services</a> in Dale City, Virginia.</p>
     <p>{tel_link("btn btn-call")}</p>
   </div>
   <div>{img("ladder", "rounded")}</div>
