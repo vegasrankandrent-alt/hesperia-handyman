@@ -194,3 +194,10 @@ a.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,27,45,.1)
 .legal-toc ol{margin:6px 0 0;padding-left:1.2em;columns:2}
 @media(max-width:600px){.legal-toc ol{columns:1}}
 .legal-related{margin-top:2.5em;padding-top:1em;border-top:1px solid var(--line)}
+
+/* service card photos */
+.post-card{padding:0;overflow:hidden}
+.post-card h3,.post-card p,.post-card .more{padding:0 22px}
+.post-card h3{margin-top:18px}
+.post-card .more{display:block;padding-bottom:22px}
+.post-thumb{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
